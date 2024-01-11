@@ -1,1 +1,1 @@
-Welcome to the global-stock-market-analytics wiki!
+Welcome to the Global Stock Market Analytics wiki!
